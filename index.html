@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Audio Exporter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="exporter">
+      <h1>Offline Audio Exporter</h1>
+
+      <!-- Drag & Drop -->
+      <div id="dropzone">
+        <p>Drop MP3/WAV here<br /><span>or click to browse</span></p>
+        <input type="file" id="fileInput" accept="audio/*" hidden />
+      </div>
+
+      <audio id="preview" controls hidden></audio>
+
+      <button id="export" disabled>Render & Export WAV</button>
+      <a id="download" hidden></a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
